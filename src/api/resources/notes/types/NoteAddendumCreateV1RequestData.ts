@@ -35,4 +35,5 @@ export interface NoteAddendumCreateV1RequestData {
     MONITORING_DATA?: BridgeApi.NoteAddendumCreateV1RequestDataFieldMonitoringDatum[];
     SCORED_ASSESSMENTS?: BridgeApi.NoteAddendumCreateV1RequestDataFieldScoredAssessment[];
     INITIATING_VISIT_DATE?: string;
+    SLEEP_STUDY_DATE?: string;
 }

@@ -35,4 +35,5 @@ export interface ServiceNoteGetV1ResponseAddendaElementData {
     MONITORING_DATA?: BridgeApi.ServiceNoteGetV1ResponseAddendaElementDataFieldMonitoringDatum[];
     SCORED_ASSESSMENTS?: BridgeApi.ServiceNoteGetV1ResponseAddendaElementDataFieldScoredAssessment[];
     INITIATING_VISIT_DATE?: string;
+    SLEEP_STUDY_DATE?: string;
 }

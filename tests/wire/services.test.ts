@@ -2161,6 +2161,7 @@ describe("Services", () => {
                     { score: "score", type: "PHQ-9" },
                 ],
                 INITIATING_VISIT_DATE: "INITIATING_VISIT_DATE",
+                SLEEP_STUDY_DATE: "SLEEP_STUDY_DATE",
             },
             signature: {
                 timestamp: "2024-01-15T09:30:00Z",
@@ -2213,6 +2214,7 @@ describe("Services", () => {
                             { score: "score", type: "PHQ-9" },
                         ],
                         INITIATING_VISIT_DATE: "INITIATING_VISIT_DATE",
+                        SLEEP_STUDY_DATE: "SLEEP_STUDY_DATE",
                     },
                     signature: {
                         timestamp: "2024-01-15T09:30:00Z",
@@ -2265,6 +2267,7 @@ describe("Services", () => {
                             { score: "score", type: "PHQ-9" },
                         ],
                         INITIATING_VISIT_DATE: "INITIATING_VISIT_DATE",
+                        SLEEP_STUDY_DATE: "SLEEP_STUDY_DATE",
                     },
                     signature: {
                         timestamp: "2024-01-15T09:30:00Z",
@@ -2341,6 +2344,7 @@ describe("Services", () => {
                     },
                 ],
                 INITIATING_VISIT_DATE: "INITIATING_VISIT_DATE",
+                SLEEP_STUDY_DATE: "SLEEP_STUDY_DATE",
             },
             signature: {
                 timestamp: "2024-01-15T09:30:00Z",
@@ -2405,6 +2409,7 @@ describe("Services", () => {
                             },
                         ],
                         INITIATING_VISIT_DATE: "INITIATING_VISIT_DATE",
+                        SLEEP_STUDY_DATE: "SLEEP_STUDY_DATE",
                     },
                     signature: {
                         timestamp: "2024-01-15T09:30:00Z",
@@ -2469,6 +2474,7 @@ describe("Services", () => {
                             },
                         ],
                         INITIATING_VISIT_DATE: "INITIATING_VISIT_DATE",
+                        SLEEP_STUDY_DATE: "SLEEP_STUDY_DATE",
                     },
                     signature: {
                         timestamp: "2024-01-15T09:30:00Z",
